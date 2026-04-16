@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <link rel="icon" href="./images/logo.png">
+    <title>GigFlow.uz</title>
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Inter + Poppins accent -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./hire.css">
+    <link rel="stylesheet" href="./jobs.css">
+</head>
+<body>
+    <!-- ========== GIGFLOW.UZ MODERN HEADER (ONLY) ========== -->
+    <header class="gigflow-navbar">
+        <div class="navbar-container">
+            <!-- LEFT: Logo (height 60px) -->
+            <div class="logo-wrapper">
+                <a href="#" class="logo-link">
+                    <img src="./images/logo.png" alt="GigFlow.uz" class="logo-img">
+                </a>
+            </div>
+
+            <!-- CENTER: Desktop Navigation Menu -->
+<nav class="desktop-nav">
+  <ul class="nav-menu-list">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#jobs">Find Jobs</a></li>
+    <li><a href="#workers">Find Workers</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+</nav>    
+
+            <!-- RIGHT: Language Switcher + Auth Buttons -->
+            <div class="right-actions">
+                <!-- Language Switcher with Icons -->
+                <div class="language-switcher">
+                    <button class="lang-option" data-lang="uz">UZ</button>
+                    <button class="lang-option" data-lang="ru">RU</button>
+                    <button class="lang-option active-lang" data-lang="en">EN</button>
+                </div>
+
+                <!-- Auth Buttons -->
+                <div class="auth-group">
+  <a href="auth.html" class="btn-auth btn-login">
+    <i class="fas fa-sign-in-alt"></i> Login
+  </a>
+
+  <a href="auth.html" class="btn-auth btn-register">
+    <i class="fas fa-user-plus"></i> Register
+  </a>
+</div>
+
+                <!-- Mobile Burger Button (visible only on small screens) -->
+                <button class="burger-btn" id="burgerMenuBtn" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation (hidden by default, JS toggles) -->
+        <div class="mobile-nav-panel" id="mobileNavPanel">
+            <ul class="mobile-nav-list">
+                <li><a href="#" data-key="home">Home</a></li>
+                <li><a href="#" data-key="findJobs">Find Jobs</a></li>
+                <li><a href="#" data-key="findWorkers">Find Workers</a></li>
+                <li><a href="#" data-key="about">About</a></li>
+            </ul>
+            <div class="mobile-lang-auth">
+                <div class="mobile-lang-switch">
+                    <span><i class="fas fa-globe"></i> Language:</span>
+                    <div class="mobile-lang-buttons">
+                        <button class="mobile-lang-btn" data-lang="uz">UZ</button>
+                        <button class="mobile-lang-btn" data-lang="ru">RU</button>
+                        <button class="mobile-lang-btn active-mobile-lang" data-lang="en">EN</button>
+                    </div>
+                </div>
+                <div class="mobile-auth-buttons">
+                    <button class="mobile-login-btn"><i class="fas fa-sign-in-alt"></i> Login</button>
+                    <button class="mobile-register-btn"><i class="fas fa-user-plus"></i> Register</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+   <section class="hero-section" id="home">
+    <div class="hero-container">
+        <!-- LEFT SIDE: Text Content -->
+        <div class="hero-content">
+            <!-- Badge / Mini tag for modern feel -->
+            <div class="hero-badge">
+                <i class="fas fa-rocket"></i> 
+                <span data-lang="hero_badge">Freelance Marketplace</span>
+            </div>
+            
+            <!-- Main Heading -->
+            <h1 class="hero-title" data-lang="hero_title">Find Workers or Jobs Easily</h1>
+            
+            <!-- Subheading -->
+            <p class="hero-subtitle" data-lang="hero_sub">GigFlow connects developers and workers with people who need help</p>
+            
+            <!-- CTA Buttons -->
+            <div class="hero-buttons">
+                <button class="hero-btn hero-btn-primary" data-lang="btn_jobs">Find Jobs</button>
+                <button class="hero-btn hero-btn-secondary" data-lang="btn_workers">Hire Workers</button>
+            </div>
+            
+            <!-- Search Bar -->
+            <div class="hero-search">
+                <div class="search-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="search-input" data-lang="search_placeholder" placeholder="Search for jobs or workers...">
+                    <button class="search-btn">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="search-trends">
+                    <span data-lang="trending">Trending:</span>
+                    <a href="#">Web Development</a>
+                    <a href="#">Design</a>
+                    <a href="#">AI</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- RIGHT SIDE: Illustration Image -->
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <img src="./heros.png" alt="GigFlow Illustration" class="hero-illustration">
+                <!-- Optional floating elements for extra modern vibe -->
+                <div class="floating-element floating-1">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="floating-element floating-2">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="floating-element floating-3">
+                    <i class="fas fa-users"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Wave / decorative bottom element -->
+    <div class="hero-wave">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120">
+            <path fill="#0f172a" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+        </svg>
+    </div>
+</section>
+
+   <section class="jobs-section">
+        <div class="jobs-container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 class="section-title">Available Jobs</h2>
+                <p class="section-subtitle">Find work that matches your skills</p>
+            </div>
+
+            <!-- Search and Filter Bar -->
+            <div class="search-filter-bar">
+                <div class="search-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search jobs by title...">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active-filter" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="developer">Developers</button>
+                    <button class="filter-btn" data-filter="worker">Workers</button>
+                </div>
+            </div>
+
+            <!-- Jobs Grid -->
+            <div class="jobs-grid" id="jobsGrid">
+                <!-- Job Card 1 - Web Developer -->
+                <div class="job-card" data-category="developer" data-title="Web Developer">
+                    <div class="card-badge">Hot</div>
+                    <div class="card-header">
+                        <h3 class="job-title">Web Developer</h3>
+                        <span class="category-badge developer-badge">
+                            <i class="fas fa-code"></i> Developer
+                        </span>
+                    </div>
+                    <p class="job-description">Create responsive websites using React and modern CSS. Need to deliver high-quality code.</p>
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>40 hours</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$1,200 - $1,800</span>
+                        </div>
+                    </div>
+                    <button class="apply-btn" data-job="Web Developer">Apply Now</button>
+                </div>
+
+                <!-- Job Card 2 - Cleaner -->
+                <div class="job-card" data-category="worker" data-title="Professional Cleaner">
+                    <div class="card-header">
+                        <h3 class="job-title">Professional Cleaner</h3>
+                        <span class="category-badge worker-badge">
+                            <i class="fas fa-broom"></i> Worker
+                        </span>
+                    </div>
+                    <p class="job-description">Office cleaning service needed. 3 times per week, must bring own supplies.</p>
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>15 hours/week</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$25/hour</span>
+                        </div>
+                    </div>
+                    <button class="apply-btn" data-job="Professional Cleaner">Apply Now</button>
+                </div>
+
+                <!-- Job Card 3 - Electrician -->
+                <div class="job-card" data-category="worker" data-title="Electrician">
+                    <div class="card-badge">Urgent</div>
+                    <div class="card-header">
+                        <h3 class="job-title">Electrician</h3>
+                        <span class="category-badge worker-badge">
+                            <i class="fas fa-bolt"></i> Worker
+                        </span>
+                    </div>
+                    <p class="job-description">Need experienced electrician for wiring installation in new building. Licensed preferred.</p>
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>20 hours</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$35/hour</span>
+                        </div>
+                    </div>
+                    <button class="apply-btn" data-job="Electrician">Apply Now</button>
+                </div>
+
+                <!-- Job Card 4 - UI/UX Designer -->
+                <div class="job-card" data-category="developer" data-title="UI/UX Designer">
+                    <div class="card-header">
+                        <h3 class="job-title">UI/UX Designer</h3>
+                        <span class="category-badge developer-badge">
+                            <i class="fas fa-paint-brush"></i> Developer
+                        </span>
+                    </div>
+                    <p class="job-description">Design modern dashboard and mobile app interfaces. Must know Figma or Adobe XD.</p>
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>25 hours</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$800 - $1,200</span>
+                        </div>
+                    </div>
+                    <button class="apply-btn" data-job="UI/UX Designer">Apply Now</button>
+                </div>
+
+                <!-- Job Card 5 - Plumber -->
+                <div class="job-card" data-category="worker" data-title="Plumber">
+                    <div class="card-header">
+                        <h3 class="job-title">Plumber</h3>
+                        <span class="category-badge worker-badge">
+                            <i class="fas fa-wrench"></i> Worker
+                        </span>
+                    </div>
+                    <p class="job-description">Fix leaking pipes and install new bathroom fixtures. Emergency job available.</p>
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>10 hours</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$40/hour</span>
+                        </div>
+                    </div>
+                    <button class="apply-btn" data-job="Plumber">Apply Now</button>
+                </div>
+
+                <!-- Job Card 6 - Mobile App Developer -->
+                <div class="job-card" data-category="developer" data-title="Mobile App Developer">
+                    <div class="card-badge">Featured</div>
+                    <div class="card-header">
+                        <h3 class="job-title">Mobile App Developer</h3>
+                        <span class="category-badge developer-badge">
+                            <i class="fas fa-mobile-alt"></i> Developer
+                        </span>
+                    </div>
+                    <p class="job-description">Build cross-platform mobile app using Flutter/React Native. Previous experience required.</p>
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>60 hours</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>$2,500 - $3,500</span>
+                        </div>
+                    </div>
+                    <button class="apply-btn" data-job="Mobile App Developer">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <i class="fas fa-search"></i>
+                <p>No jobs found matching your criteria</p>
+            </div>
+        </div>
+    </section>
+
+
+<section class="workers-section" id="workers">
+    <div class="workers-container">
+        <!-- Section Header -->
+        <div class="section-header">
+            <h2 class="section-title" data-lang="title_workers">Available Workers</h2>
+            <p class="section-subtitle" data-lang="subtitle_workers">Find the right person for your job</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active-filter" data-filter="all" data-lang="filter_all">All</button>
+            <button class="filter-btn" data-filter="developer" data-lang="filter_developers">Developers</button>
+            <button class="filter-btn" data-filter="worker" data-lang="filter_workers">Workers</button>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="cards-grid" id="workersGrid">
+            <!-- Card 1 - Developer -->
+            <div class="worker-card" data-category="developer">
+                <div class="card-badge">Top Rated</div>
+                <div class="card-image">
+                    <img src="./images/user1.png" alt="Ali Valiyev">
+                </div>
+                <div class="card-content">
+                    <h3 class="worker-name">Ali Valiyev</h3>
+                    <span class="worker-type">Full-Stack Developer</span>
+                    <p class="worker-desc">React, Node.js expert with 5+ years experience. Fast delivery.</p>
+                    <div class="worker-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>4.8</span>
+                    </div>
+                    <button class="hire-btn" data-lang="btn_hire">Hire</button>
+                </div>
+            </div>
+
+            <!-- Card 2 - Worker (Builder) -->
+            <div class="worker-card" data-category="worker">
+                <div class="card-image">
+                    <img src="./images/user2.png" alt="Bekzod Karimov">
+                </div>
+                <div class="card-content">
+                    <h3 class="worker-name">Bekzod Karimov</h3>
+                    <span class="worker-type">Professional Builder</span>
+                    <p class="worker-desc">Construction, renovation, and repair services. Quality guaranteed.</p>
+                    <div class="worker-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>5.0</span>
+                    </div>
+                    <button class="hire-btn" data-lang="btn_hire">Hire</button>
+                </div>
+            </div>
+
+            <!-- Card 3 - Developer -->
+            <div class="worker-card" data-category="developer">
+                <div class="card-badge">Fast Response</div>
+                <div class="card-image">
+                    <img src="./images/user3.png" alt="Dilnoza Rakhimova">
+                </div>
+                <div class="card-content">
+                    <h3 class="worker-name">Dilnoza Rakhimova</h3>
+                    <span class="worker-type">UI/UX Designer & Frontend</span>
+                    <p class="worker-desc">Beautiful, responsive designs with user-first approach.</p>
+                    <div class="worker-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>4.7</span>
+                    </div>
+                    <button class="hire-btn" data-lang="btn_hire">Hire</button>
+                </div>
+            </div>
+
+            <!-- Card 4 - Worker (Cleaner) -->
+            <div class="worker-card" data-category="worker">
+                <div class="card-image">
+                    <img src="./images/user4.png" alt="Jamshid Tursunov">
+                </div>
+                <div class="card-content">
+                    <h3 class="worker-name">Jamshid Tursunov</h3>
+                    <span class="worker-type">Professional Cleaner</span>
+                    <p class="worker-desc">Deep cleaning, office and home sanitization. Eco-friendly.</p>
+                    <div class="worker-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>4.9</span>
+                    </div>
+                    <button class="hire-btn" data-lang="btn_hire">Hire</button>
+                </div>
+            </div>
+
+            <!-- Card 5 - Developer -->
+            <div class="worker-card" data-category="developer">
+                <div class="card-badge">Expert</div>
+                <div class="card-image">
+                    <img src="./images/user5.png" alt="Shoxrux Mirzaev">
+                </div>
+                <div class="card-content">
+                    <h3 class="worker-name">Shoxrux Mirzaev</h3>
+                    <span class="worker-type">Mobile Developer</span>
+                    <p class="worker-desc">iOS & Android apps, Flutter specialist. 100+ projects done.</p>
+                    <div class="worker-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>4.6</span>
+                    </div>
+                    <button class="hire-btn" data-lang="btn_hire">Hire</button>
+                </div>
+            </div>
+
+            <!-- Card 6 - Worker (Electrician) -->
+            <div class="worker-card" data-category="worker">
+                <div class="card-image">
+                    <img src="./images/user6.png" alt="Sardor Alimov">
+                </div>
+                <div class="card-content">
+                    <h3 class="worker-name">Sardor Alimov</h3>
+                    <span class="worker-type">Electrician</span>
+                    <p class="worker-desc">Wiring, installations, repairs. Licensed and insured.</p>
+                    <div class="worker-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>5.0</span>
+                    </div>
+                    <button class="hire-btn" data-lang="btn_hire">Hire</button>
+                </div>
+
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="chatbot-container">
+    <!-- Floating Chat Button -->
+    <button class="chat-toggle-btn" id="chatToggleBtn">
+        <i class="fas fa-comment-dots"></i>
+        <span class="notification-dot"></span>
+    </button>
+
+    <!-- Chat Window -->
+    <div class="chat-window" id="chatWindow">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="chat-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="chat-header-text">
+                    <h3 data-lang="chat_title">GigFlow AI</h3>
+                    <span class="online-status">● Online</span>
+                </div>
+            </div>
+            <button class="chat-close-btn" id="chatCloseBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Welcome message will be added by JS -->
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+            <div class="input-wrapper">
+                <input type="text" class="chat-input" id="chatInput" data-lang="input_placeholder" placeholder="Type your message...">
+                <button class="chat-send-btn" id="chatSendBtn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="chat-typing" id="chatTyping">
+                <span>GigFlow AI is typing</span>
+                <span class="typing-dots">...</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="gigflow-footer" id="about">
+    <div class="footer-container">
+        <!-- Column 1: About -->
+        <div class="footer-column">
+            <h3 class="footer-logo">GigFlow</h3>
+            <p class="footer-description" data-lang="footer_desc">
+                GigFlow connects workers and clients easily
+            </p>
+            <div class="footer-social">
+                <a href="#" class="social-icon" aria-label="Telegram">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Column 2: Links -->
+        <div class="footer-column">
+            <h4 class="footer-title" data-lang="footer_links">Links</h4>
+            <ul class="footer-links">
+                <li><a href="#" data-lang="link_home">Home</a></li>
+                <li><a href="#" data-lang="link_jobs">Find Jobs</a></li>
+                <li><a href="#" data-lang="link_workers">Find Workers</a></li>
+                <li><a href="#" data-lang="link_about">About</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Contact -->
+        <div class="footer-column">
+            <h4 class="footer-title" data-lang="footer_contact">Contact</h4>
+            <ul class="footer-contact-list">
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:info@gigflow.uz">info@gigflow.uz</a>
+                </li>
+                <li>
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:+998901234567">+998 90 123 45 67</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="footer-bottom">
+        <p>&copy; 2025 GigFlow.uz. <span data-lang="copyright">All rights reserved.</span></p>
+    </div>
+</footer>
+
+<!-- Fixed Advertisement Banner (Bottom-Right) -->
+<div class="ad-banner" id="adBanner">
+    <button class="ad-close-btn" id="closeAdBtn" aria-label="Close advertisement">
+        <i class="fas fa-times"></i>
+    </button>
+    <img src="./images/reklama.png" alt="Advertisement" class="ad-image">
+    <div class="ad-text">
+        <span class="ad-badge">Sponsored</span>
+        <p>Get 20% off your first hire!</p>
+    </div>
+</div>
+
+<!-- Font Awesome is required for icons (already included in main project) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+ <div class="modal-overlay" id="hireModalOverlay">
+    <div class="modal-container" id="hireModal">
+        <div class="modal-header">
+            <h2 class="modal-title">
+                <i class="fas fa-user-plus"></i>
+                <span data-lang="hire_title">Hire Worker</span>
+            </h2>
+            <button class="modal-close" id="closeModalBtn">
+                <i class="fas fa-times"></i>
+            </button>        </div>
+        
+        <div class="modal-body">
+            <!-- Worker Name (Auto-filled) -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-user"></i>
+                    <span data-lang="worker_name">Worker Name</span>
+                </label>
+                <input type="text" id="workerNameInput" class="form-input" readonly disabled>
+            </div>
+
+            <!-- Job Title -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-briefcase"></i>
+                    <span data-lang="job_title">Job Title</span>
+                </label>
+                <input type="text" id="jobTitleInput" class="form-input" placeholder="e.g., Web Development, Cleaning, Design">
+            </div>
+
+            <!-- Work Type (Solo / Team) -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-users"></i>
+                    <span data-lang="work_type">Work Type</span>
+                </label>
+                <div class="work-type-buttons">
+                    <button type="button" id="workTypeSolo" class="work-type-btn active-work-type">
+                        <i class="fas fa-user"></i> Solo
+                    </button>
+                    <button type="button" id="workTypeTeam" class="work-type-btn">
+                        <i class="fas fa-users"></i> Team
+                    </button>
+                </div>
+            </div>
+
+            <!-- Number of Workers (Hidden by default, shows when Team selected) -->
+            <div class="form-group hidden-group" id="workersCountGroup">
+                <label class="form-label">
+                    <i class="fas fa-user-friends"></i>
+                    <span data-lang="workers_count">Number of Workers</span>
+                </label>
+                <input type="number" id="workersCountInput" class="form-input" min="2" max="20" value="2" placeholder="2-20 workers">
+            </div>
+
+            <!-- Hours Input -->
+            <div class="form-row">
+                <div class="form-group half">
+                    <label class="form-label">
+                        <i class="fas fa-clock"></i>
+                        <span data-lang="hours">Hours</span>
+                    </label>
+                    <input type="number" id="hoursInput" class="form-input" min="1" max="100" value="2" placeholder="Hours">
+                </div>
+
+                <!-- Price Input -->
+                <div class="form-group half">
+                    <label class="form-label">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span data-lang="price">Price</span>
+                    </label>
+                    <div class="price-input-wrapper">
+                        <select id="currencySelect" class="currency-select">
+                            <option value="USD">USD</option>
+                            <option value="UZS">UZS</option>
+                        </select>
+                        <input type="number" id="priceInput" class="form-input price-input" placeholder="Amount" step="0.01">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Description Textarea -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-file-alt"></i>
+                    <span data-lang="description">Description</span>
+                </label>
+                <textarea id="descriptionInput" class="form-textarea" rows="3" placeholder="Describe the job requirements..."></textarea>
+            </div>
+
+            <!-- Contact Method -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-phone-alt"></i>
+                    <span data-lang="contact_method">Contact Method</span>
+                </label>
+                <div class="contact-methods">
+                    <div class="contact-field">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" id="phoneInput" class="form-input" placeholder="+998 XX XXX XX XX">
+                    </div>
+                    <div class="contact-field">
+                        <i class="fab fa-telegram"></i>
+                        <input type="text" id="telegramInput" class="form-input" placeholder="@username">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-footer">
+            <button class="btn-cancel" id="cancelModalBtn">
+                <i class="fas fa-times"></i>
+                <span data-lang="cancel">Cancel</span>
+            </button>
+            <button class="btn-submit" id="submitRequestBtn">
+                <i class="fas fa-paper-plane"></i>
+                <span data-lang="send">Send Request</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Font Awesome (already in project, but ensure it's available) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <script src="./script.js"></script>
+    <script src="./hire.js"></script>
+    <script src="./jobs.js"></script>
+</body>
+</html>
